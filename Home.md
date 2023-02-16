@@ -1,4 +1,4 @@
-# Hola!
+# Índice
 Aquí podrás aprender Java!
 
 > Literales
